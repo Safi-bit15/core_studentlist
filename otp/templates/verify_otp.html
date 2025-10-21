@@ -1,0 +1,7 @@
+<h2>Verify OTP</h2>
+<form method="post">
+  {% csrf_token %}
+  <p>OTP sent to: {{ target }}</p>
+  <input type="text" name="code" placeholder="Enter OTP" required>
+  <button type="submit">Verify</button>
+</form>
